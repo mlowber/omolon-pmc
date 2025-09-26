@@ -1,0 +1,321 @@
+[
+    {
+        "id": "omolon-pmc_system_bounty-hunter-hound-systems",
+        "name": "'Bounty Hunter' HOUND SYSTEMS",
+        "sp": 2,
+        "tags": [{
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          },
+          {
+              "id": "tg_limited",
+              "val": 2
+          }
+        ],
+        "source": "OPMC",
+        "license": "HEIR APPARENT",
+        "license_level": 1,
+        "actions": [{
+          "name": "HOUND Systems",
+          "activation": "Protocol",
+          "detail": "Designate a target within sensor range and line of sight as a protocol. Until they are destroyed, they are marked by the HOUND systems, granting you +1 Accuracy on all attacks, checks, and saves against that character. Additionally, allies within your sensor range that are HIDDEN or INVISIBLE gain +1 Accuracy on all attacks, checks and saves against targets marked by the HOUND Systems. Only one character may be marked by the HOUND systems at a time. You may not mark another target until the curent one is destroyed."
+        }],
+        "description": "Specialized mercenary tech used to hunt down wanted targets. The systems are capable of evaluating the surface details and apparent capabilities of its quarry, and are synchronized with the on-board computer to provide enhanced targeting and combat assistance. This version in particular has been overclocked to be more... 'maleable'..."
+      },
+      {
+        "id": "omolon-pmc_system_firecracker-roll",
+        "name": "CN-140 'Firecracker Roll'",
+        "sp": 2,
+        "tags": [{
+            "id": "tg_unique"
+          }
+        ],
+        "source": "OPMC",
+        "license": "IMPERIAL DECREE",
+        "license_level": 1,
+        "actions": [{
+          "activation": "Full",
+          "detail": "All targets in a Burst 2 arc must make an Engineering save or take 2 Explosive damage, 2 Heat, and become Impaired until the end of their next turn."
+        }],
+        "description": "A simple, yet effective approach to a defensive area-denial weapon - inspired by the devices on-board the IMPERIAL DECREE. The CN-140 is a rolled-up sheet of featherlight steel, riddled with small explosive charges that detonate with loud, disorienting flashes after being unfurled."
+      },
+      {
+        "id": "omolon-pmc_system_antithesis-philosophy-suite",
+        "name": "ANTITHESIS PHILOSOPHY SUITE",
+        "type": "Tech",
+        "sp": 2,
+        "tags": [{
+            "id": "tg_unique"
+          },
+          {
+              "id": "tg_limited",
+              "val": 2
+          }
+        ],
+        "source": "OPMC",
+        "license": "ABIDE THE RETURN",
+        "license_level": 1,
+        "effect": "SWORD Logic and BOMB Logic may only be used once per round, and cannot be used in the same round.",
+        "actions": [{
+            "name": "SWORD Logic",
+            "activation": "Invade",
+            "detail": "Your target becomes Shredded until it is damaged. The next successful attack against them that originates within 3 spaces of the target grants the aggressor Overshield equal to half of the total damage dealt - to a maximum of 5. Overshield granted by SWORD Logic and BOMB Logic do not stack. If the target clears the Shredded condition by any means, it is no longer affected by SWORD Logic."
+          },
+          {
+            "name": "BOMB Logic",
+            "activation": "Invade",
+            "detail": "Your target gains resistance to Kinetic, Energy, and Explosive damage until the end of their next turn. For each character adjacent to the target - hostile or friendly - the target additionally gains 1 Overshield - to a maximum of 5. Overshield granted by SWORD Logic and BOMB Logic do not stack."
+          }
+        ],
+        "description": "An interesting data file found in the salvaged systems archive of the ABIDE THE RETURN. It clearly contains two distinct, injectable information packages, however we were not able to view the contents simultaneously. There must be an inhibitor of some sort to prevent data comparison, but the team was unable to identify how."
+      },
+      {
+        "id": "omolon-pmc_system_reactor-failsafe",
+        "name": "REACTOR FAILSAFE",
+        "sp": 2,
+        "tags": [{
+            "id": "tg_unique"
+          }
+        ],
+        "source": "OPMC",
+        "license": "SPARE RATIONS",
+        "license_level": 1,
+        "actions": [{
+          "activation": "Reaction",
+          "detail": "The first time you would take Stress damage in a scene, you may instead destroy this system as a reaction."
+        }],
+        "description": "The instrument acts as a blowoff valve for the reactor of the machine it's installed on. Should the reactor ever reach a critical state, the device will siphon the heat and radiation before jetissoning itself from the core. Thinktank engineers have been postulating on how this could be accomplished for years. Looks like someone finally figured it out."
+      },
+      {
+        "id": "omolon-pmc_system_incorporeal-construction",
+        "name": "INCORPOREAL CONSTRUCTION",
+        "type": "Shield",
+        "sp":3,
+        "tags": [{
+            "id": "tg_shield"
+          },
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "source": "OPMC",
+        "license": "GNAWING HUNGER",
+        "license_level": 1,
+        "actions": [{
+          "name": "Dissipation",
+          "activation": "Protocol",
+          "detail": "As a protocol, you may activate the Incorporeal Construction of your mech. Until the start of your next turn, you become Slowed, Impaired, and any character that makes an attack or forces a save against you must first make a SYSTEMS save or the action is lost and negated. This system costs 1 additional Heat each time it is used, resetting at the end of the current scene."
+        }],
+        "description": "<span class='horus--subtle'>[when you do not know what i am, then i am something. when you know what i am, then i am nothing. what am i?]</span>"
+      },
+      {
+        "id": "omolon-pmc_system_gnawing-hunger-of-the-abyss",
+        "name": "GNAWING HUNGER OF THE ABYSS",
+        "type": "Tech",
+        "sp": 2,
+        "tags": [{
+            "id": "tg_unique"
+          }
+        ],
+        "source": "OPMC",
+        "license": "GNAWING HUNGER",
+        "license_level": 1,
+        "actions": [{
+            "name": "Emaciate",
+            "activation": "Invade",
+            "detail": "The target becomes Slowed until the end of their next turn. If the target is already slowed, they additionally become Immobilized until the end of their next turn. If the target is already Immobilized, they additionally become Stunned until the end of their next turn. Each target may only be stunned in this way once per scene."
+          },
+          {
+            "name": "Enfeast",
+            "activation": "Invade",
+            "detail": "The target immediately clears all conditions inflicted by characters other than themselves. The target then takes 1 heat per condition cleared in this way."
+          }
+        ],
+        "description": "<span class='horus--subtle'>[come, dear child. feast until the pain goes away. feast until you are satiated. feast until you are no longer welcome. then i shall grant you hunger once more. then you will know true emptiness. and when you plead into the abyss, you will understand. for my name is famine and glutton both.]</span>"
+      },
+      {
+        "id": "omolon-pmc_system_causality-paradigm-matrix",
+        "name": "CAUSALITY-PARADIGM MATRIX",
+        "sp": 2,
+        "tags": [{
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "source": "OPMC",
+        "license": "RUINOUS EFFIGY",
+        "license_level": 1,
+        "actions": [{
+          "name": "Expand Dominion",
+          "activation": "Reaction",
+          "detail": "Once per round, you may validate your Causality-Paradigm Matrix to either reroll a 1d20 or force another character within sensor range and line of sight to reroll a 1d20 as a reaction. The new result must be kept."
+        }],
+        "description": "“Frankly, we have no clue how this works. It just does. We've asked the engineers that developed it at Harrison Armory, and they declined to answer. Part of me believes it's because they don't know either. The system makes a prediction of acts to come - mind you, with NO indication of actual data processing - at nearly undetectable speeds, and it is accurate a staggeringly high percentage of the time. This thing simply ignores the principles of statistics. I don't like it.“ - Marko Venir, Chief of Engineering aboard the OMS-Trident"
+      },
+      {
+        "id": "opmc_heir-apparent_placeholder_2",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "HEIR APPARENT",
+        "license_level": 2,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_heir-apparent_placeholder_3",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "HEIR APPARENT",
+        "license_level": 3,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_imperial-decree_placeholder_2",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "IMPERIAL DECREE",
+        "license_level": 2,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_imperial-decree_placeholder_3",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "IMPERIAL DECREE",
+        "license_level": 3,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_abide-the-return_placeholder_2",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "ABIDE THE RETURN",
+        "license_level": 2,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_abide-the-return_placeholder_3",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "ABIDE THE RETURN",
+        "license_level": 3,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_spare-rations_placeholder_2",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "SPARE RATIONS",
+        "license_level": 2,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_spare-rations_placeholder_3",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "SPARE RATIONS",
+        "license_level": 3,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_gnawing-hunger_placeholder_2",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "GNAWING HUNGER",
+        "license_level": 2,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_gnawing-hunger_placeholder_3",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "GNAWING HUNGER",
+        "license_level": 3,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_ruinous-effigy_placeholder_2",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "RUINOUS EFFIGY",
+        "license_level": 2,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      },
+      {
+        "id": "opmc_ruinous-effigy_placeholder_3",
+        "name": " ",
+        "type": "System",
+        "sp": 0,
+        "tags": [],
+        "source": "OPMC",
+        "license": "RUINOUS EFFIGY",
+        "license_level": 3,
+        "description": "This is a placeholder to prevent errors.",
+        "data_type": "system",
+        "aptitude": {}
+      }
+]

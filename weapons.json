@@ -1,0 +1,353 @@
+[
+    {
+  "id": "omolon-pmc_weapon_nemesis-sledge",
+  "name": "NEMESIS SLEDGE",
+  "source": "OPMC",
+  "license": "OPMC",
+  "license_level": 0,
+  "mount": "Superheavy",
+  "type": "Melee",
+  "profiles": [{
+    "name": "Kinetic Hammer",
+    "range": [{
+      "type": "Threat",
+      "val": 1
+    }],
+    "damage": [{
+      "type": "Kinetic",
+      "val": "2d6+4"
+    }],
+"on_attack": "After resolving an attack with this weapon, you may choose to engage the Volatile Momentum Thrusters. The weapon changes to Rocket Hammer mode, using the airflow from the previous swing to ignite the rear-mounted boosters.",
+"tags": [{
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_reliable",
+        "val": 4
+      }
+    ]
+  },
+  {
+    "name": "Rocket Hammer",
+    "range": [{
+      "type": "Threat",
+      "val": 2
+    }],
+    "damage": [{
+      "type": "Explosive",
+      "val": "3d6+6"
+    }],
+"on_hit": "Deal 1 AP Explosive damage to all characters within Burst 1 of the target before applying Knockback. Revert to Kinetic Hammer mode, discharging the rear-mounted boosters upon impact.",
+"tags": [
+    {
+    "id": "tg_ap"
+},
+{
+    "id": "tg_reliable",
+    "val": 6
+},
+    {
+        "id": "tg_heat_self",
+        "val": 3
+      },
+      {
+        "id": "tg_knockback",
+        "val": 3
+      }
+    ]
+  }
+],
+"tags": [
+  {
+      "id": "tg_unique"
+  }],
+  "description": "An oversized rocket-powered sledgehammer, pried from the hands of the NEMESIS."
+    },
+    {
+        "id": "omolon-pmc_weapon_ruinous-effigy-singularity-lance",
+  "name": "RUINOUS EFFIGY SINGULARITY LANCE",
+  "source": "OPMC",
+  "license": "RUINOUS EFFIGY",
+  "license_level": 1,
+  "mount": "Superheavy",
+  "type": "Spool Weapon",
+  "no_mods": true,
+  "no_core_bonus": true,
+  "no_synergies": true,
+  "range": [{
+    "type": "Line",
+    "val": 30
+  }],
+  "tags": [{
+    "id": "tg_loading"
+  },
+{
+  "id": "tg_ordnance"
+},
+{
+  "id": "tg_heat_self",
+  "val": 5
+},
+{
+  "id": "tg_limited",
+  "val": 1
+},
+{
+  "id": "tg_indestructible"
+},
+{
+  "id": "tg_unique"
+}],
+  "description": "A weapon which seems to defy the laws of relativity. It contains a paracausal 'pocket', which itself houses a miniature gravitational singularity. The spooling of the internal devices allows one to 'stretch' the paracausal pocket outwards like a needle to a surprising distance, causing the singularity housed inside to collapse the mass around the extrusion. In layman's terms: a black hole cannon.",
+  "effect": "All characters within the affected area must succeed on an AGILITY save or take 1 Structure damage. On a success, they instead take damage equal to half of their total HP. If this damage were to cause Structure damage, they instead are reduced to 1 HP. This damage cannot be reduced or prevented in any way. Objects smaller than Size 5 such as cover and terrain are completely annihilated. This weapon cannot benefit from or trigger your talents, systems, mods, or core bonuses in any way. Additionally, its limited uses cannot be restored by any means outside of a Full Repair."
+    },
+    {
+      "id": "omolon-pmc_weapon_imperial-decree-pylon-gauntlet",
+"name": "IMPERIAL DECREE PYLON GAUNTLET",
+"source": "OPMC",
+"license": "IMPERIAL DECREE",
+"license_level": 1,
+"mount": "Heavy",
+"type": "Melee",
+"range": [{
+  "type": "Threat",
+  "val": 1
+}],
+"damage": [{
+  "type": "Kinetic",
+  "val": "1d6+6"
+}],
+"on_attack": "If the target is not GRAPPLED or PRONE, this weapon gains Inaccurate.",
+  "on_hit": "If the target is GRAPPLED or PRONE, this weapon deals Explosive damage instead of Kinetic and gains Armor-Piercing (AP). If the target is both GRAPPLED and PRONE, you may immediately make a second attack with this weapon as a reaction, dealing half damage.",
+"tags": [{
+"id": "tg_reliable",
+"val": 3
+}],
+"description": "A retrofit version of the primary arm of the IMPERIAL DECREE. Contrary to its nomenclature, this weapon functionally acts as a replacement limb rather than as a glove or attachment. It's forearm features a large cylinder - housing a superheated, hypderdense mass-pillar - which can be engaged to add a secondary explosive impact to downward bludgeoning attacks.",
+"effect": "This weapon can be used while JAMMED."
+  },
+  {
+    "id": "omolon-pmc_weapon_spare-rations-extruder",
+"name": "SPARE RATIONS EXTRUDER",
+"source": "OPMC",
+"license": "SPARE RATIONS",
+"license_level": 1,
+"mount": "Main",
+"type": "CQB",
+"damage": [{
+  "type": "Kinetic",
+  "val": 1
+},
+{
+  "type": "Energy",
+  "val": 1
+},
+{
+  "type": "Explosive",
+  "val": 1
+}],
+"range": [{
+"type": "Cone",
+"val": 3
+}],
+"effect": "You may choose to destroy this weapon at the start of your turn as a protocol. When this weapon is destroyed by any means, you immediately create a Size 3 cube of raw printer material in a free and adjacent area. The cube provides hard cover, is immune to tech attacks, and is a single object with 30 HP and Evasion 5. If no suitable area is available, you instead become STUNNED and take Burn equal to your current heat.",
+"on_attack": "Create a Size 1 cube of printer material in a free space, adjacent to you, in the direction of the target. The cube provides hard cover, is immune to tech attacks, and is a single object with 5 HP and Evasion 5. If no suitable space is available, you instead become SLOWED and take 4 Heat.",
+"on_hit": "You may take 2 Heat in order to deal 2 Heat to the target.",
+"on_crit": "You may take 2 Burn in order to deal 2 Burn to the target.",
+"actions": [
+  {
+    "name": "Overload Extruder",
+    "activation": "Protocol",
+    "detail": "You may choose to destroy this weapon at the start of your turn as a protocol. When this weapon is destroyed by any means, you immediately create a Size 3 cube of raw printer material in a free and adjacent area. The cube provides hard cover, is immune to tech attacks, and is a single object with 30 HP and Evasion 5. If no suitable area is available, you instead become STUNNED and take Burn equal to your current heat."
+  }
+],
+"tags": [{
+  "id": "tg_heat_self",
+  "val": 1
+  }],
+"sp": 1,
+"description": "The spontaneous printing apparatus wielded by the SPARE RATIONS. This volatile device is a 'weapon' in the loosest of terms, and is only recommended to be used by those with high reactor tolerance or improved heat dissipation equipment. Prone to violent self-actuation. User caution is highly advised."
+},
+{
+  "id": "omolon-pmc_weapon_cravy-dockett-rotary-hgl",
+  "name": "'CRAVY DOCKET' ROTARY HGL",
+  "mount": "Heavy",
+  "type": "Launcher",
+  "damage": [{
+    "type": "Explosive",
+    "val": "2d6"
+  }],
+  "range": [{
+      "type": "Range",
+      "val": 8
+    },
+    {
+      "type": "Blast",
+      "val": 1
+    }
+  ],
+  "tags": [{
+      "id": "tg_arcing"
+    },
+    {
+      "id": "tg_loading_x",
+      "val": 6
+    }
+  ],
+  "source": "OPMC",
+  "license": "OPMC",
+  "license_level": 0,
+  "effect": "This weapon may be fired up to six times before reloading. Additionally, this weapon may be fired as a Barrage. When used as a Barrage, you may fire this weapon twice in place of using different mounts, targetting the same target or different ones. This weapon is the only weapon that may be fired as part of a Barrage.",
+  "description": "Scavenged from the vacant frame of the Jerry Rigger known as the Cravy Dockett. This weapon appears to be a modified heavy grenade launcher, capable of launching a volley of explosives before reloading."
+},
+{
+  "id":"omolon-pmc_weapon_keraunos-twins",
+  "name":"KERAUNOS TWINS",
+  "mount":"Main",
+  "type":"Melee",
+  "tags":[
+    {
+      "id":"tg_unique"
+    }
+  ],
+  "source":"SSC",
+  "license":"ATLAS",
+  "license_level":3,
+  "effect":"This weapon can only be equipped in a Flex or Heavy mount.<br>You may begin any fight in any of this weapon's stances and may take a stance or shift between stances as a protocol. Once you have taken a stance, you remain in it until you take a new stance, this weapon is destroyed, or you are STUNNED or JAMMED. You can also drop a stance as a free action.<br>Additionally, you gain resistance to any heat generated by overcharging to skirmish with this weapon.",
+  "actions":[
+    {
+      "name":"Shift Stance",
+      "activation":"Protocol",
+      "detail":"Change this weapon's stance."
+    },
+    {
+      "name":"Drop Stance",
+      "activation":"Free",
+      "detail":"Drop this weapon's stance."
+    }
+  ],
+  "profiles":[
+    {
+      "name": "No Stance",
+          "damage":[
+    {
+      "type":"Kinetic",
+      "val":"1d6-1"
+    }
+  ],
+  "range":[
+    {
+      "type":"Threat",
+      "val":1
+    }
+  ],
+  "tags":[
+    {
+      "id":"tg_reliable",
+      "val":1
+    }
+  ],
+  "effect":"This weapon can attack two targets at a time, and can be used even while JAMMED."
+},
+    {
+      "name":"Stance: Thunder",
+      "damage":[
+        {
+          "type":"Explosive",
+          "val":"1d6+2"
+        }
+      ],
+      "range":[
+        {
+          "type":"Threat",
+          "val":2
+        }
+      ],
+      "tags":[
+        {
+          "id":"tg_inaccurate"
+        },
+        {
+          "id":"tg_ap"
+        }
+      ]
+    },
+    {
+      "name":"Stance: Lightning",
+      "damage":[
+        {
+          "type":"Energy",
+          "val":"3"
+        }
+      ],
+      "range":[
+        {
+          "type":"Threat",
+          "val":1
+        }
+      ],
+      "tags":[
+        {
+          "id":"tg_accurate"
+        }
+      ],
+      "effect":"Critical hits with this weapon can trigger the Chain Lightning reaction",
+      "actions":[
+        {
+          "activation":"Reaction",
+          "name":"Chain Lightning",
+          "frequency":"1/round",
+          "trigger":"After critically hitting with this weapon while in Stance: Lightning.",
+          "detail":"Deal 2 energy to the target of the attack. You may then immediately deal 2 energy to another hostile character within range 5 and line of sight of your target that has not been affected by Chain Lightning this round. Repeat this process from the latest target until there are no valid targets left."
+        }
+      ]
+    },
+    {
+      "effect_type":"Profile",
+      "name":"Stance: Momentary Divinity",
+      "actions": [
+        {
+          "name": "Advent of Levin",
+          "activation": "Full",
+          "detail": "If you have made attacks in both Stance: Thunder and Stance: Lightning during this scene, you can use Advent of Levin as a full action, but can’t move or take any other actions on the same turn.<br>After using Advent of Levin, you may not use it again until you have made attacks with both Stance: Thunder and Stance: Lightning."
+        }
+      ],
+      "damage":[
+        {
+          "type":"Burn",
+          "val":"1d6+4"
+        }
+      ],
+      "range":[
+        {
+          "type":"Range",
+          "val":12
+        }
+      ],
+      "effect":"This weapon can attack up to a number of targets equal to your Grit, generating 3 additional heat per target past the first. The burn damage dealt by this weapon can't be reduced in any way, including by other effects and systems (such as Resistance, Armor, etc).<br>After using this weapon, you immediately fall Prone and are stunned until the end of the current turn.<br>Any and all heat generated during this attack is calculated and applied at the end of the turn.",
+      "tags":[
+        {
+          "id":"tg_seeking"
+        },
+        {
+          "id":"tg_smart"
+        },
+        {
+          "id":"tg_reliable",
+          "val":5
+        },
+        {
+          "id":"tg_knockback",
+          "val":5
+        },
+        {
+          "id":"tg_heat_self",
+          "val":3
+        }
+      ]
+    }
+  ],
+  "description":"A pair of swords liberated from the Thunderbolt, the custom Ronin frame of Nikoli Zaeva. These two weapons are as much an artpiece as they are a weapon of war. Their design is such that the blades interlock, magnetizing to one another, allowing them to fit onto a single mount. The highly sophisticated alloy they are constructed from houses a special injection code, like an instruction manual to be downloaded to whatever frame they are linked with. On the surface, this allows the user to generate tonitruant sonic booms and arcs of electricity. A deeper inspection reveals a hidden subroutine, allowing a more devoted user to unlock their full perverse, unbridled, and unapologetic destructive potential-- just as their <span class='horus--subtle'>master</span> intended. The subroutine is encrypted with a simple 'N.T.', a secret signature left by the developer.<br><span class='horus--subtle'>[pay close attention. here exists god's thunder. come now, please try to pay attention.]</span>",
+  "sp":1
+}
+]

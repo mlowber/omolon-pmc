@@ -1,0 +1,290 @@
+[
+    {
+        "id": "opmc_frames_heir-apparent",
+        "license_level": 1,
+        "source": "OPMC",
+        "name": "HEIR APPARENT",
+        "mechtype": [
+          "Specialty"
+        ],
+        "description": " ",
+        "mounts": [
+          "Main"
+        ],
+        "stats": {
+          "size": 1,
+          "structure": 4,
+          "stress": 4,
+          "armor": 0,
+          "hp": 10,
+          "evasion": 8,
+          "edef": 8,
+          "heatcap": 6,
+          "repcap": 5,
+          "sensor_range": 10,
+          "tech_attack": 0,
+          "save": 10,
+          "speed": 4,
+          "sp": 6
+        },
+        "traits": [
+          {
+            "name": " ",
+            "description": " "
+          },
+          {
+            "name": " ",
+            "description": " "
+          }
+        ],
+        "core_system": {
+          "name": " ",
+          "description": "",
+          "active_name": " ",
+          "active_effect": " ",
+          "activation": " "
+        },
+        "image_url": "https://i.ibb.co/RcmgGhg/DIRGE-1-Heir-Apparent-1100x1100.png",
+        "y_pos": 40
+      },
+      {
+          "id": "opmc_frames_imperial-decree",
+          "license_level": 1,
+          "source": "OPMC",
+          "name": "IMPERIAL DECREE",
+          "mechtype": [
+            "Specialty"
+          ],
+          "description": " ",
+          "mounts": [
+            "Main"
+          ],
+          "stats": {
+            "size": 1,
+            "structure": 4,
+            "stress": 4,
+            "armor": 0,
+            "hp": 10,
+            "evasion": 8,
+            "edef": 8,
+            "heatcap": 6,
+            "repcap": 5,
+            "sensor_range": 10,
+            "tech_attack": 0,
+            "save": 10,
+            "speed": 4,
+            "sp": 6
+          },
+          "traits": [
+            {
+              "name": " ",
+              "description": " "
+            },
+            {
+              "name": " ",
+              "description": " "
+            }
+          ],
+          "core_system": {
+            "name": " ",
+            "description": "",
+            "active_name": " ",
+            "active_effect": " ",
+            "activation": " "
+          },
+          "image_url": "https://i.ibb.co/S60DQJz/DIRGE-2-Imperial-Decree-1100x1100.png",
+          "y_pos": 30
+        },
+        {
+            "id": "opmc_frames_abide-the-return",
+            "license_level": 1,
+            "source": "OPMC",
+            "name": "ABIDE THE RETURN",
+            "mechtype": [
+              "Specialty"
+            ],
+            "description": " ",
+            "mounts": [
+              "Main"
+            ],
+            "stats": {
+              "size": 1,
+              "structure": 4,
+              "stress": 4,
+              "armor": 0,
+              "hp": 10,
+              "evasion": 8,
+              "edef": 8,
+              "heatcap": 6,
+              "repcap": 5,
+              "sensor_range": 10,
+              "tech_attack": 0,
+              "save": 10,
+              "speed": 4,
+              "sp": 6
+            },
+            "traits": [
+              {
+                "name": " ",
+                "description": " "
+              },
+              {
+                "name": " ",
+                "description": " "
+              }
+            ],
+            "core_system": {
+              "name": " ",
+              "description": "",
+              "active_name": " ",
+              "active_effect": " ",
+              "activation": " "
+            },
+            "image_url": "https://i.ibb.co/kqNVPmN/DIRGE-3-Abide-the-Return-1100x1100.png",
+            "y_pos": 40
+          },
+          {
+              "id": "opmc_frames_spare-rations",
+              "license_level": 1,
+              "source": "OPMC",
+              "name": "SPARE RATIONS",
+              "mechtype": [
+                "Specialty"
+              ],
+              "description": " ",
+              "mounts": [
+                "Main"
+              ],
+              "stats": {
+                "size": 1,
+                "structure": 4,
+                "stress": 4,
+                "armor": 0,
+                "hp": 10,
+                "evasion": 8,
+                "edef": 8,
+                "heatcap": 6,
+                "repcap": 5,
+                "sensor_range": 10,
+                "tech_attack": 0,
+                "save": 10,
+                "speed": 4,
+                "sp": 6
+              },
+              "traits": [
+                {
+                  "name": " ",
+                  "description": " "
+                },
+                {
+                  "name": " ",
+                  "description": " "
+                }
+              ],
+              "core_system": {
+                "name": " ",
+                "description": "",
+                "active_name": " ",
+                "active_effect": " ",
+                "activation": " "
+              },
+              "image_url": "https://i.ibb.co/5hbTF9Y/DIRGE-4-Spare-Rations-1100x1100.png",
+              "y_pos": 60
+            },
+            {
+                "id": "opmc_frames_gnawing-hunger",
+                "license_level": 1,
+                "source": "OPMC",
+                "name": "GNAWING HUNGER",
+                "mechtype": [
+                  "Specialty"
+                ],
+                "description": " ",
+                "mounts": [
+                  "Main"
+                ],
+                "stats": {
+                  "size": 1,
+                  "structure": 4,
+                  "stress": 4,
+                  "armor": 0,
+                  "hp": 10,
+                  "evasion": 8,
+                  "edef": 8,
+                  "heatcap": 6,
+                  "repcap": 5,
+                  "sensor_range": 10,
+                  "tech_attack": 0,
+                  "save": 10,
+                  "speed": 4,
+                  "sp": 6
+                },
+                "traits": [
+                  {
+                    "name": " ",
+                    "description": " "
+                  },
+                  {
+                    "name": " ",
+                    "description": " "
+                  }
+                ],
+                "core_system": {
+                  "name": " ",
+                  "description": "",
+                  "active_name": " ",
+                  "active_effect": " ",
+                  "activation": " "
+                },
+                "image_url": "https://i.ibb.co/RDf7MhG/DIRGE-5-Gnawing-Hunger-1100x1100.png",
+                "y_pos": 25
+              },
+              {
+                  "id": "opmc_frames_ruinous-effigy",
+                  "license_level": 1,
+                  "source": "OPMC",
+                  "name": "RUINOUS EFFIGY",
+                  "mechtype": [
+                    "Specialty"
+                  ],
+                  "description": " ",
+                  "mounts": [
+                    "Main"
+                  ],
+                  "stats": {
+                    "size": 1,
+                    "structure": 4,
+                    "stress": 4,
+                    "armor": 0,
+                    "hp": 10,
+                    "evasion": 8,
+                    "edef": 8,
+                    "heatcap": 6,
+                    "repcap": 5,
+                    "sensor_range": 10,
+                    "tech_attack": 0,
+                    "save": 10,
+                    "speed": 4,
+                    "sp": 6
+                  },
+                  "traits": [
+                    {
+                      "name": " ",
+                      "description": " "
+                    },
+                    {
+                      "name": " ",
+                      "description": " "
+                    }
+                  ],
+                  "core_system": {
+                    "name": " ",
+                    "description": "",
+                    "active_name": " ",
+                    "active_effect": " ",
+                    "activation": " "
+                  },
+                  "image_url": "https://i.ibb.co/MswVBRb/DIRGE-6-Ruinous-Effigy-1100x1100.png",
+                  "y_pos": 25
+                }
+            ]

@@ -1,0 +1,35 @@
+[
+    {
+        "id": "omolon-pmc_mods_heir-apparent-flechette-loads",
+        "name": "HEIR APPARENT FLECHETTE LOADS",
+        "sp": 2,
+        "allowed_types": ["CQB"],
+        "source": "OPMC",
+        "license": "HEIR APPARENT",
+        "license_level": 1,
+        "effect": "Once per turn, immediately after making an attack with the weapon this mod is equipped to, all characters in a Cone 3 area aimed directly towards the target must make a Hull save or take 2 AP Kinetic damage. Targets that succeed on the save instead take 1 AP Kinetic damage.",
+        "description": "Adds a secondary packing of ferrofluid flechette darts that take form when exposed to an electric current. Upon weapon discharge, these projectiles fan outwards, perforating anything unfortunate enough to survive the inital weapon payload.",
+        "tags": [{
+            "id": "tg_unique"
+        }]
+    },
+    {
+        "id": "omolon-pmc_mods_blade-above-crown",
+        "name": "BLADE ABOVE CROWN",
+        "sp": 2,
+        "allowed_types": ["Melee"],
+        "restricted_sizes": ["Superheavy", "Auxiliary"],
+        "source": "OPMC",
+        "license": "ABIDE THE RETURN",
+        "license_level": 1,
+        "effect": "On Crit: Once per round when you critically strike a target with a Main or Heavy Melee weapon that this mod is attached to, you may take 1 Stress damage to immediately deal bonus Burn damage equal to your heat cap. The attack and damage rolls resolve before the Stress damage is taken.",
+        "description": "The weapon this mod is attached to is directly connected to the deepest parts of its host's reactor core. This allows the user to forcefully overload their own reactor - bypassing limiter emplacements - and funnel the energy generated directly into the target. For best results, use when weapon is deeply embedded. Test results have been described as: 'satisfying'.",
+        "tags": [{
+            "id": "tg_unique"
+        },
+        {
+            "id": "tg_limited",
+            "val": 1
+        }]
+    }
+]

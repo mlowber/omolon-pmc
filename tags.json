@@ -1,0 +1,7 @@
+[
+    {
+      "id": "tg_loading_x",
+      "name": "LOADING {VAL}",
+      "description": "This weapon must be reloaded after a set number of uses. Mechs can reload with Stabilize and some systems."
+    }
+]
